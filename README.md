@@ -161,9 +161,6 @@ youtube_summarizer/
 
 Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
-## ⚠️ Avertissement légal
-
-Cette application est destinée à un usage éducatif et personnel uniquement. Assurez-vous de respecter les conditions d'utilisation de YouTube et les droits d'auteur. Utilisez uniquement vos propres vidéos ou du contenu libre de droits.
 
 ## 🆘 Support
 
